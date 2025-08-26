@@ -1,0 +1,96 @@
+.graph-container {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+  
+    /* 网格背景 */
+    background-color: #f9f9f9;
+    background-image: linear-gradient(to right, #e0e0e0 1px, transparent 1px),
+                      linear-gradient(to bottom, #e0e0e0 1px, transparent 1px);
+    background-size: 40px 40px; /* 网格间距 */
+    overflow: hidden;
+  }
+  .graph-container::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 500px;
+    height: 500px;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.7); /* 不透明遮住网格 */
+    backdrop-filter: blur(4px); /* 模糊后面内容，有雾感 */
+    -webkit-backdrop-filter: blur(4px); /* 兼容性 */
+    z-index: 0;
+    pointer-events: none;
+    box-shadow: 0 0 60px rgba(0, 0, 0, 0.08);
+  }
+
+  .tooltip-fade {
+    animation: fadeIn 0.15s ease-out;
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(2px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  .page-title {
+    position: fixed;
+    top: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    z-index: 1000;
+  }
+  
+  .paper-context-label {
+    font-size: 25px;
+    font-weight: 600;
+    color: #3e72a9;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+    display: inline-block;
+  }
+  
+  .paper-main-title {
+    font-size: 28px;
+    font-weight: bold;
+    font-family: "Georgia", serif;
+    color: #222;
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 10px 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    border-bottom: 2px solid #ccc;
+  }
+
+
+  .header-right {
+    display: flex;
+    align-items: center;
+  }
+  
+  .graph-search-box {
+    padding: 6px 12px;
+    font-size: 14px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    outline: none;
+    width: 180px;
+    transition: all 0.2s ease;
+  }
+  
+  .graph-search-box:focus {
+    border-color: #2c6db8;
+    box-shadow: 0 0 0 2px rgba(44, 109, 184, 0.15);
+  }
+
+  

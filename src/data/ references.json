@@ -1,0 +1,32 @@
+{
+    "5": {
+      "id": "ref1",
+      "title": "Narrative as virtual reality : immersion and interactivity in literature and electronic media",
+      "content": "Is there a significant difference in attitude between immersion in a game and immersion in a movie or novel? What are the new possibilities for representation offered by the emerging technology of virtual reality? As Marie-Laure Ryan demonstrates in Narrative as Virtual Reality, the questions raised by new, interactive technologies have their precursors and echoes in pre-electronic literary and artistic traditions. Formerly a culture of immersive ideals—getting lost in a good book, for example—we are becoming, Ryan claims, a culture more concerned with interactivity. Approaching the idea of virtual reality as a metaphor for total art, Narrative as Virtual Reality applies the concepts of immersion and interactivity to develop a phenomenology of reading. Ryan’s analysis encompasses both traditional literary narratives and the new textual genres made possible by the electronic revolution of the past few years, such as hypertext, electronic poetry, interactive movies and drama, digital installation art, and computer role-playing games. Interspersed among the book’s chapters are several “interludes” that focus exclusively on either key literary texts that foreshadow what we now call “virtual reality,” including those of Baudelaire, Huysmans, Ignatius de Loyola, Calvino, and science-fiction author Neal Stephenson, or recent efforts to produce interactive art forms, like the hypertext “novel” Twelve Blue by Michael Joyce, and I’m Your Man, an interactive movie. As Ryan considers the fate of traditional narrative patterns in digital culture, she revisits one of the central issues in modern literary theory—the opposition between a presumably passive reading that is taken over by the world a text represents and an active, deconstructive reading that imaginatively participates in the text’s creation. About the Author: Marie-Laure Ryan is an independent scholar and former software consultant. She is the author of Possible Worlds, Artificial Intelligence, and Narrative Theory and the editor of Cyberspace Textuality: Computer Technology and Literary Theory.",
+      "url": "https://atraf.ir/wp-content/uploads/2018/10/revayat-vagheiyate-majazi.pdf"
+    },
+    "1": {
+      "id": "ref2",
+      "title": "Hypertextual dynamics in a life set for two",
+      "content": "In most hypertexts the contents of nodes and the positions of links are fixed. Making these elements dynamic can help writers solve structural problems and help prevent navigational dilemmas for readers. The hypertext poem A Life Set for Two demonstrates several techniques for doing this. Floating links are positioned dynamically in response to the reader’s progress. Variable nodes change their texts according to factors such as their context within the current reading. The texts of individual nodes are also influenced by global states—settings that can be changed manually by the reader or automatically by the program.",
+      "url": "https://dl.acm.org/doi/10.1145/234828.234836"
+    },
+    "2": {
+      "id": "ref3",
+      "title": "Complex information processing: a file structure for the complex, the changing and the indeterminate",
+      "content": "The kinds of file structures required if we are to use the computer for personal files and as an adjunct to creativity are wholly different in character from those customary in business and scientific data processing. They need to provide the capacity for intricate and idiosyncratic arrangements, total modifiability, undecided alternatives, and thorough internal documentation. I want to explain how some ideas developed and what they are. The original problem was to specify a computer system for personal information retrieval and documentation, able to do some rather complicated things in clear and simple ways. In this paper I will explain the original problem. Then I will explain why the problem is not simple, and why the solution (a file structure) must yet be very simple. The file structure suggested here is the Evolutionary List File, to be built of zippered lists.",
+      "url": "https://dl.acm.org/doi/10.1145/800197.806036"
+    },
+    "3": {
+        "id": "ref4",
+      "title": "No More Teacher's Dirty Looks",
+      "content": "In his 1965 paper “A File Structure for the Complex, the Changing, and the Indeterminate,” Ted Nelson argues that traditional file structures are inadequate for personal creativity and knowledge work. He proposes the Evolutionary List File (ELF), a dynamic, modifiable system built on “zippered lists” that support branching alternatives, internal documentation, and non-linear organization. The paper introduces the concept of hypertext as a form of interconnected media that cannot be effectively represented on paper, laying the conceptual groundwork for future interactive digital media.",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/965768.965770"
+    },
+    "4": {
+        "id": "ref5",
+      "title": "What hypertext is",
+      "content": "Over the past couple of decades, as the term “hypertext” has gained popular currency, the question “What is hypertext?” has been raised repeatedly. Our most respected scholars offer a range of different—at times incompatible—answers. This paper argues that the best way to address this diversity is to adopt a historical approach, as is common with other intellectually central terms like “natural selection,” “communism,” and “psychoanalysis.” In the case of “hypertext,” the term originated with Theodor Holm (“Ted”) Nelson, and this paper examines two of his early publications—the 1965 “A File Structure for the Complex, the Changing, and the Indeterminate” and the 1970 “No More Teachers’ Dirty Looks”—to uncover its original meaning. It concludes that hypertext was initially coined to describe forms of hypermedia (human-authored media that “branch or perform on request”) that function textually. This definition contrasts with literary interpretations that focus solely on hyperlinks, as well as with research-oriented definitions that prioritize knowledge-work tools over media. The paper ultimately advocates for a more inclusive and historically grounded understanding of the term.",
+      "url": "https://dl.acm.org/doi/10.1145/1012807.1012844"
+    }
+  }
